@@ -144,7 +144,6 @@ export const CREDENTIALS = [
 ] as const;
 
 export const STATS = [
-  { value: 58, suffix: "M+", label: "Premium placed for contractors — rental yards and fleets", prefix: "$" },
   { value: 2, suffix: " hr", label: "Claims response — reach a person, not a queue", prefix: "" },
   { value: 50, suffix: "", label: "States licensed and writing", prefix: "" },
   { value: 20, suffix: "+", label: "Years insuring contractor operations", prefix: "" },

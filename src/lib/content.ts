@@ -23,8 +23,6 @@ export const COPY = {
     h1Highlight: "the fleet you rent out",
     subcopy:
       "Inland marine / equipment floater, rented-to-others coverage, equipment breakdown, general liability, commercial auto for delivery fleets, workers' comp, and commercial umbrella — purpose-built for equipment rental companies. Skid steers, excavators, boom lifts, trailers, tools, and party/event rentals. A-rated carriers. 15-minute quotes.",
-    statValue: "$58M+",
-    statLabel: "Premium placed for contractors — rental yards, fleets, and equipment operators",
     imageAlt: "Equipment rental yard at dawn — excavators, skid steers, and boom lifts staged for delivery",
   },
   nav: { ariaLabel: "Equipment Rental Insurance home" },
@@ -124,7 +122,7 @@ export const COPY = {
     valuesTitle: "Four things we won't compromise on.",
     timeline: [
       { year: "2005", title: "Contractors Choice Agency founded", desc: "Josh Cotner opens CCA in Chandler, AZ, after years working in the trades — built to insure contractors, operators, and equipment owners the right way." },
-      { year: "15 yrs", title: "Expanded to specialty equipment markets", desc: "After placing programs for dozens of specialty contractor categories, CCA extends expertise to equipment rental and fleet operations with unique risk profiles." },
+      { year: "15 yrs", title: "Expanded to specialty equipment markets", desc: "After placing programs for specialty contractor categories, CCA extends expertise to equipment rental and fleet operations with unique risk profiles." },
       { year: "Today", title: "Dedicated equipment rental division", desc: "Equipment Rental Insurance focuses CCA's expertise on rental yard owners — operations where inland marine, rented-to-others exposure, and equipment values are the real risks." },
     ],
     values: [

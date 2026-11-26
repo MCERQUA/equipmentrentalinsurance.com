@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowRight, ShieldCheck, Star, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Star, CheckCircle2 } from "lucide-react";
 import { SITE, BRAND } from "@/lib/site";
 import { COPY } from "@/lib/content";
 
@@ -51,18 +51,6 @@ export function Hero() {
                 <img src="/images/hero.jpg" alt={COPY.hero.imageAlt} className="w-full h-[420px] md:h-[520px] object-cover" loading="eager" />
                 <div className="absolute inset-0 bg-gradient-to-t from-espresso/30 via-transparent to-transparent" />
               </div>
-
-              <motion.div initial={prefersReduced ? {} : { opacity: 0, y: 20 }} animate={prefersReduced ? {} : { opacity: 1, y: 0 }} transition={{ delay: 0.6, duration: 0.6 }} className="absolute -bottom-6 -left-4 md:-left-8 bg-white rounded-2xl shadow-warm-lg border border-adobe p-5 max-w-[15rem]">
-                <div className="flex items-start gap-3">
-                  <div className="flex-shrink-0 h-11 w-11 rounded-xl bg-clay-gradient flex items-center justify-center">
-                    <ShieldCheck className="h-6 w-6 text-white" />
-                  </div>
-                  <div>
-                    <p className="font-heading font-extrabold text-espresso text-2xl leading-none">{COPY.hero.statValue}</p>
-                    <p className="text-xs text-mocha mt-1 leading-snug">{COPY.hero.statLabel}</p>
-                  </div>
-                </div>
-              </motion.div>
 
               <motion.div initial={prefersReduced ? {} : { opacity: 0, y: -10 }} animate={prefersReduced ? {} : { opacity: 1, y: 0 }} transition={{ delay: 0.75, duration: 0.6 }} className="absolute -top-4 -right-3 md:-right-6 bg-sage text-white rounded-2xl shadow-warm-lg px-4 py-3">
                 <p className="font-heading font-bold text-sm">NPN #{SITE.npn}</p>
