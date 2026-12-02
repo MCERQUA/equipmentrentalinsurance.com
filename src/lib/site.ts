@@ -9,11 +9,6 @@ export const SITE = {
   tagline: "Insurance for Equipment Rental Companies — Protect the Fleet You Rent Out",
   description:
     "Specialized commercial insurance for equipment rental companies — inland marine / equipment floater, rented-to-others coverage, equipment breakdown, general liability, commercial auto for delivery fleets, workers' comp, and commercial umbrella. Skid steers, excavators, boom lifts, trailers, tools, and party/event rentals. Licensed all 50 states.",
-  phone: "844-967-5247",
-  phoneAlt: "855-336-7189",
-  phoneHref: "tel:+18449675247",
-  phoneAltHref: "tel:+18553367189",
-  email: "josh@contractorschoiceagency.com",
   founded: 2005,
   npn: "8608479",
   address: {
